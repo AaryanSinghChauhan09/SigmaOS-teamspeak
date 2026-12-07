@@ -114,7 +114,7 @@ fn main() -> ExitCode {
                         "{}",
                         [item.id.as_str(), item.name.as_str(), item.address.as_str()].join("\t")
                     ),
-                    None => return fail(format!("no server {id:?}")),
+                    None => return fail("no server {id:?}"),
                 }
             }
             Some("count") => println!("{}", mgr.server_items().count()),
@@ -160,7 +160,7 @@ fn main() -> ExitCode {
                         ]
                         .join("\t")
                     ),
-                    None => return fail(format!("no channel {id:?}")),
+                    None => return fail("no channel {id:?}"),
                 }
             }
             Some("count") => println!("{}", mgr.channel_items().count()),
