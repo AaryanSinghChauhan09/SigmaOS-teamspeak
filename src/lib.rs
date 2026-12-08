@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-teamspeak: Voice chat server model.
 //!
 //! Real implementation: servers, channels, validation.

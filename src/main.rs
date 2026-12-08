@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-teamspeak — CLI over the Teamspeak entity store.
 //!
 //! Commands per entity (server (Server), channel (Channel)):
