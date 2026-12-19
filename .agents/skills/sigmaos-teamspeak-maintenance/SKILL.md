@@ -1,6 +1,6 @@
 ---
 name: sigmaos-teamspeak-maintenance
-description: Maintain SigmaOS-teamspeak (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-teamspeak (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-teamspeak Maintenance & Parity Skill
