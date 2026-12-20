@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Voice chat server model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-teamspeak` · Version `0.1.0` · Kind `voice_chat` · Category `Applications`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
