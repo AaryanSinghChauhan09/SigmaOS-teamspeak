@@ -1,6 +1,6 @@
 # SigmaOS-teamspeak
 
-No GitHub description is set; component scope remains unclassified.
+Voice chat server model.
 
 - **Category:** Applications
 - **Engine:** voice_chat
