@@ -7,7 +7,7 @@ description = "Voice chat server model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-teamspeak"]
 depends_on = []
 
 [maturity]
