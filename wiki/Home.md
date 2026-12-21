@@ -1,10 +1,10 @@
 # SigmaOS-teamspeak
 
-No GitHub description is set; component scope remains unclassified
+Voice chat server model
 
 ## Overview
 
-`SigmaOS-teamspeak` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-teamspeak` — Voice chat server model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
