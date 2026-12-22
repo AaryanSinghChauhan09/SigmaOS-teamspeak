@@ -4,7 +4,7 @@ Voice chat server model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-teamspeak`
 - **Maturity:** Implemented
 - **Language:** rust
 
